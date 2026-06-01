@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(where conda *)",
+      "Bash(conda --version)",
+      "Read(//c/Users/Administrator/Documents/WindowsPowerShell/**)",
+      "Read(//c/Users/Administrator/My Documents/WindowsPowerShell/**)",
+      "Read(//c/Users/Administrator/OneDrive/Documents/WindowsPowerShell/**)",
+      "Bash(/c/Users/Administrator/anaconda3/condabin/conda list *)",
+      "Bash(/c/Users/Administrator/anaconda3/condabin/conda config *)",
+      "Read(//c/Users/Administrator/anaconda3/Scripts/**)",
+      "Read(//c/Users/Administrator/anaconda3/condabin/**)",
+      "Bash(cmd.exe /c \"C:\\\\Users\\\\Administrator\\\\anaconda3\\\\Scripts\\\\conda.exe config --show channels 2>&1\")",
+      "Bash(\"C:/Users/Administrator/anaconda3/envs/xtb/python.exe\" -m pip install pandas scikit-learn --dry-run)",
+      "Bash(powershell.exe -Command \"& 'C:\\\\Users\\\\Administrator\\\\anaconda3\\\\Scripts\\\\conda.exe' config --show channels 2>&1\")",
+      "Bash(powershell.exe -Command \"& 'C:\\\\Users\\\\Administrator\\\\anaconda3\\\\Scripts\\\\conda.exe' install -n xtb pandas -c defaults --dry-run 2>&1\")",
+      "Bash(powershell.exe -Command \"& 'C:\\\\Users\\\\Administrator\\\\anaconda3\\\\Scripts\\\\conda.exe' install -n xtb pandas 2>&1\")"
+    ]
+  }
+}
