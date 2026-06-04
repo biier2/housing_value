@@ -2,6 +2,7 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
+import matplotlib.pyplot as plt
 from sklearn.datasets import fetch_california_housing
 
 #1.加载数据
@@ -20,6 +21,8 @@ for i, col in enumerate(X.columns):
     axes[i].set_title(f'{col} vs MedHouseVal')
 
 plt.tight_layout()
+plt.rcParams['font.sans-serif'] = ['SimHei']
+plt.rcParams['axes.unicode_minus'] = False
 plt.show()
 
 

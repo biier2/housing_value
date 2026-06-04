@@ -2,6 +2,7 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
+import matplotlib.pyplot as plt
 from sklearn.datasets import fetch_california_housing
 
 #1.加载数据
@@ -30,6 +31,8 @@ plt.axvline(x=5.0, color='red', linestyle='--', label='cap at 5.0')#截断线的
 plt.xlabel('MedHouseVal(unit:$100,000)')
 plt.ylabel('frequency')
 plt.title('房价中位数分布')
+plt.rcParams['font.sans-serif'] = ['SimHei']
+plt.rcParams['axes.unicode_minus'] = False
 plt.legend()
 plt.show()
 
